@@ -1,0 +1,27 @@
+{
+  "name": "mimo-agent-benchmark",
+  "version": "0.1.0",
+  "description": "Automated benchmark and optimization agent for Xiaomi MiMo-V2.5 in real-world Agent scenarios",
+  "type": "module",
+  "scripts": {
+    "benchmark": "node src/benchmark/runner/index.js",
+    "report": "node src/benchmark/reporter/index.js",
+    "analyze": "node src/optimizer/analyzer/index.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [
+    "mimo",
+    "xiaomi",
+    "llm",
+    "benchmark",
+    "agent",
+    "performance",
+    "optimization"
+  ],
+  "author": "iqki",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,23 @@
+{
+  "mimo": {
+    "baseUrl": "https://token-plan-cn.xiaomimimo.com/v1",
+    "apiKey": "your-mimo-api-key-here",
+    "model": "mimo-v2.5-pro",
+    "maxTokens": 8192
+  },
+  "benchmark": {
+    "scenarios": ["long-context", "multi-tool", "planning"],
+    "iterations": 10,
+    "concurrency": 3,
+    "duration": "8h"
+  },
+  "profiling": {
+    "sampleInterval": 1000,
+    "enableContextTracking": true,
+    "enableResourceMonitor": true
+  },
+  "output": {
+    "rawDir": "./data/raw",
+    "reportDir": "./data/reports"
+  }
+}
